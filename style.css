@@ -1,0 +1,65 @@
+#header{ 
+
+background-color: rgba(8, 8, 8, 0.911);
+}
+image{ 
+    text-align: left;
+    font-size: 30px;
+    color: rgb(163, 163, 163);
+  margin-top: auto;
+  margin-bottom: auto;
+    
+}
+div{
+
+    margin-top: auto;
+    margin-bottom: auto;
+    text-align: right;
+}
+.b1{
+margin-bottom: auto;
+margin-top: auto;
+padding-left: 10px;
+padding-right: 10px;
+padding-bottom: 10px;
+padding-top: 10px;
+margin-right: 20px;
+border-radius: 5px;
+background-color: rgb(252, 234, 213);
+}
+.b2{
+margin-bottom: auto;
+margin-top: auto;
+padding-left: 10px;
+padding-right: 10px;
+padding-bottom: 10px;
+padding-top: 10px;
+margin-right: 20px;
+border-radius: 5px;
+background-color: rgb(252, 234, 213);
+
+}
+.b3{
+margin-bottom: auto;
+margin-top: auto;
+padding-left: 10px;
+padding-right: 10px;
+padding-bottom: 10px;
+padding-top: 10px;
+margin-right: 20px;
+border-radius: 5px;
+background-color: rgb(252, 234, 213);
+
+}
+.b4{
+margin-bottom: auto;
+margin-top: auto;
+padding-left: 10px;
+padding-right: 10px;
+padding-bottom: 10px;
+padding-top: 10px;
+margin-right: 20px;
+border-radius: 5px;
+background-color: rgb(252, 234, 213);
+
+}
